@@ -1,0 +1,53 @@
+/* Mukesh Tools — Porcelain Light & Obsidian Dark Design Tokens */
+
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --gold: #C69A45;
+  --brass: #987025;
+  --steel: #71777B;
+  --accent-ink: #191B1C;
+
+  /* Light (Default — V5 Porcelain Identity) */
+  --bg: #F5F4F0;
+  --bg-elevated: #ECEAE3;
+  --bg-surface: #FFFFFF;
+  --bg-nav: rgba(245, 244, 240, 0.84);
+  --ink: #191B1C;
+  --ink-muted: #52575B;
+  --ink-subtle: #71777B;
+  --hairline: rgba(25, 27, 28, 0.11);
+  --hairline-strong: rgba(25, 27, 28, 0.22);
+  --pill-bg: rgba(25, 27, 28, 0.055);
+  --pill-hover: rgba(25, 27, 28, 0.10);
+  --glass: rgba(255, 255, 255, 0.78);
+  --hero-scrim: linear-gradient(95deg, rgba(245,244,240,0.96) 0%, rgba(245,244,240,0.88) 38%, rgba(245,244,240,0.18) 68%, rgba(245,244,240,0) 100%);
+  --modal-bg: #FAF9F6;
+  --modal-backdrop: rgba(25, 27, 28, 0.45);
+  --footer-bg: #191B1C;
+  --footer-ink: #F5F4F0;
+  --footer-muted: #A4A9AD;
+  --theme-ease: 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-theme="dark"] {
+  --bg: #0E1013;
+  --bg-elevated: #14171C;
+  --bg-surface: #181C22;
+  --bg-nav: rgba(14, 16, 19, 0.82);
+  --ink: #F5F4F0;
+  --ink-muted: #A2A8B0;
+  --ink-subtle: #788088;
+  --hairline: rgba(245, 244, 240, 0.10);
+  --hairline-strong: rgba(245, 244, 240, 0.22);
+  --pill-bg: rgba(245, 244, 240, 0.06);
+  --pill-hover: rgba(245, 244, 240, 0.12);
+  --glass: rgba(20, 23, 28, 0.80);
+  --hero-scrim: linear-gradient(95deg, rgba(14,16,19,0.96) 0%, rgba(14,16,19,0.86) 40%, rgba(14,16,19,0.28) 70%, rgba(14,16,19,0.08) 100%);
+  --modal-bg: #15181E;
+  --modal-backdrop: rgba(0, 0, 0, 0.72);
+  --footer-bg: #090B0D;
+  --footer-ink: #F5F4F0;
+  --footer-muted: #8E949C;
+}
