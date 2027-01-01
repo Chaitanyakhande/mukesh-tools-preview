@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Mukesh Tools — Precision CNC &amp; VMC Tooling (V6 Studio)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="./assets/brand/mukesh-emblem.svg" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="themeRipple" aria-hidden="true"></div>
+
+  <!-- Fixed Header with Redrawn V5 Emblem -->
+  <header class="nav-bar" id="navBar">
+    <a href="#hero" class="brand">
+      <svg class="brand-emblem" viewBox="-2 -2 148 155" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="mtGold" x1="26" y1="3" x2="98" y2="148" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#D8AA50"/>
+            <stop offset=".52" stop-color="#BC903D"/>
+            <stop offset="1" stop-color="#E0B95C"/>
+          </linearGradient>
+        </defs>
+        <g fill="url(#mtGold)">
+          <path d="M0 60 57 3 68 14 16 66 68 118 57 129Z"/>
+          <path d="M32 60 92 0 139 47H117L92 22 43 71Z"/>
+          <path d="M86 40 94 32 109 47H93Z"/>
+          <path d="M5 90 16 79 63 126 87 102H109L63 148Z"/>
+          <path d="M84 141 123 102H144L95 151Z"/>
+        </g>
+      </svg>
+      <span>Mukesh Tools</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#passage" class="nav-link">Tool Passage</a>
+      <button type="button" class="nav-link nav-range-trigger" id="navRangeTrigger" aria-expanded="false" aria-controls="rangeMegaMenu">
+        <span>Product Range</span>
+        <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <a href="#finder" class="nav-link">Finder</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch Light and Dark theme" title="Light / Dark mode">
+        <span class="theme-toggle-thumb" aria-hidden="true"></span>
+        <span class="theme-icon sun" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </span>
+        <span class="theme-icon moon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+      </button>
+      <button type="button" class="nav-quote-btn" id="openQuoteBtn">
+        <span>Quote</span>
+        <span class="quote-badge" id="navQuoteCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Morphing Product Range Mega Menu -->
+  <div class="range-mega" id="rangeMegaMenu" role="region" aria-label="Product Range Menu">
+    <div class="mega-list-wrap" id="megaList">
+      <div class="mega-glide" id="megaGlide" aria-hidden="true"></div>
+    </div>
+    <div class="mega-preview">
+      <div class="mega-preview-inner" id="megaPreviewInner">
+        <img class="mega-photo" id="megaPhoto" src="./assets/images/divisions/opt_carbide-inserts.jpg" alt="Carbide Inserts" />
+        <div class="mega-title" id="megaTitle">Carbide Inserts</div>
+        <p class="mega-desc" id="megaDesc">Turning, threading, grooving, and high-feed milling grades stocked across ISO shapes and chipbreakers.</p>
+      </div>
+      <div class="mega-actions">
+        <button type="button" class="mega-go" id="megaGoBtn">Explore SKUs →</button>
+        <button type="button" class="mega-all" id="megaAllBtn">View all 8 divisions</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="page-curtain">
+
+  <!-- SECTION 1: SCROLLTIDE-STYLE SCROLL-SCRUBBED STUDIO CANVAS HERO -->
+  <section class="hero-track" id="hero">
+    <div class="hero-sticky">
+      <canvas id="heroCanvas" aria-label="Scroll-scrubbed photorealistic CNC tooling hero"></canvas>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-overlay">
+        <div class="hero-copy-col">
+          <div class="hero-eyebrow">CNC &amp; VMC Tooling · Since 1998</div>
+          <h1 class="hero-title" id="heroHeadline">Precision in every cut.</h1>
+          <p class="hero-lead" id="heroSubcopy">
+            Genuine carbide inserts, rigid toolholders, drills, and boring systems stocked in Navi Mumbai &amp; Vasai East.
+          </p>
+          <div class="hero-actions">
+            <a href="#range" class="btn-primary">Explore Products</a>
+            <a href="#finder" class="btn-ghost">Find Part Number</a>
+          </div>
+          <div class="chapter-caption">
+            <div class="chapter-step" id="chapterStep">01 / MACRO GEOMETRY</div>
+            <p class="chapter-text" id="chapterText">TiN-coated triangular carbide insert clamped flush in a hardened graphite turning shank.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-progress">
+        <span id="heroPct">00%</span>
+        <div class="hero-track-bar"><div class="hero-track-fill" id="heroFill"></div></div>
+        <span id="heroModeLabel">STUDIO SEQUENCE · SCROLL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: PHOTOREALISTIC 6-TOOL STUDIO PASSAGE -->
+  <section class="passage-section" id="passage">
+    <div class="passage-sticky">
+      <div class="passage-header">
+        <div>
+          <span class="sec-eyebrow" style="margin-bottom: 6px;">Studio Hardware Passage</span>
+          <h2 class="passage-title">Six core cutting geometries.</h2>
+        </div>
+        <div class="passage-hint">Scroll, drag, or click any tool to inspect</div>
+      </div>
+
+      <div class="studio-viewport" id="studioViewport">
+        <div class="studio-rail" id="studioRail"></div>
+      </div>
+
+      <div class="passage-bottom">
+        <div class="passage-inspector">
+          <div class="inspector-name" id="inspectorName">Turning Toolholder</div>
+          <p class="inspector-desc" id="inspectorDesc">Rigid external clamping shank engineered for negative triangular inserts and stable chip evacuation.</p>
+          <button type="button" class="inspector-link" id="inspectorExploreBtn">Explore matching range →</button>
+        </div>
+        <div class="passage-selector" id="passageSelector"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: DESIGNED 8-FAMILY PRODUCT INDEX -->
+  <section class="section-band" id="range">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">01 — 08 / Product Index</span>
+          <h2 class="sec-title">Eight stocked tooling divisions.</h2>
+        </div>
+        <p class="sec-sub">Hover, focus, or tap any family to preview its studio specification and jump straight into stocked part numbers.</p>
+      </div>
+
+      <div class="range-layout">
+        <div class="range-index" id="rangeIndex"></div>
+        <div class="range-stage">
+          <div class="range-photo-wrap">
+            <img id="rangePhoto" src="./assets/images/divisions/opt_carbide-inserts.jpg" alt="Carbide Inserts" />
+          </div>
+          <div class="range-stage-body">
+            <h3 class="range-stage-title" id="rangeStageTitle">Carbide Inserts</h3>
+            <p class="range-stage-desc" id="rangeStageDesc">Turning, threading, grooving, and high-feed milling grades stocked across ISO geometries.</p>
+            <div class="range-stage-actions">
+              <button type="button" class="btn-primary" id="rangeViewSkusBtn">View Matching SKUs</button>
+              <button type="button" class="btn-ghost" id="rangeEnquireBtn">Enquire Family</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: PART NUMBER FINDER + APPLICATION FINDER -->
+  <section class="section-band alt" id="finder">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">Precision Sourcing</span>
+          <h2 class="sec-title">Part &amp; Application Finder.</h2>
+        </div>
+        <p class="sec-sub">Search exact ISO codes (normalized for hyphens/spaces) or filter by machining operation and workpiece material.</p>
+      </div>
+
+      <div class="mode-switch" role="tablist">
+        <button type="button" class="mode-btn active" id="tabPartMode" role="tab" aria-selected="true">Part Number Finder</button>
+        <button type="button" class="mode-btn" id="tabAppMode" role="tab" aria-selected="false">Application Finder</button>
+      </div>
+
+      <div id="partControls">
+        <div class="finder-bar">
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="skuSearch" class="search-input" placeholder="Try TNMG160408, SPMG, SNMX12, boring..." />
+          </div>
+          <span id="skuCount" style="font-family: var(--font-mono); font-size: 12px; color: var(--ink-subtle);">15 SKUs</span>
+        </div>
+        <div class="filter-pills" id="catPills"></div>
+      </div>
+
+      <div id="appControls" style="display: none;">
+        <div class="app-finder-grid">
+          <div>
+            <div class="app-group-label">1. Machining Operation</div>
+            <div class="filter-pills" id="opPills" style="margin-bottom: 0;"></div>
+          </div>
+          <div>
+            <div class="app-group-label">2. Workpiece Material</div>
+            <div class="filter-pills" id="matPills" style="margin-bottom: 0;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sku-list" id="skuList"></div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- SECTION 5: GRAPHITE FOOTER -->
+  <footer class="footer-band" id="contact">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="color: #F5F4F0;">
+            <svg class="brand-emblem" viewBox="-2 -2 148 155" fill="none" aria-hidden="true">
+              <g fill="url(#mtGold)">
+                <path d="M0 60 57 3 68 14 16 66 68 118 57 129Z"/>
+                <path d="M32 60 92 0 139 47H117L92 22 43 71Z"/>
+                <path d="M86 40 94 32 109 47H93Z"/>
+                <path d="M5 90 16 79 63 126 87 102H109L63 148Z"/>
+                <path d="M84 141 123 102H144L95 151Z"/>
+              </g>
+            </svg>
+            <span>Mukesh Tools</span>
+          </div>
+          <h2 class="footer-title">Ready to source for your shop floor?</h2>
+          <p class="footer-sub">Review your quote basket and send a clean WhatsApp or email enquiry to our Vashi or Vasai East stockists.</p>
+          <button type="button" class="footer-cta" id="footerQuoteBtn">Open Quote Basket</button>
+        </div>
+
+        <div>
+          <div class="office-label">Head Office — Vashi</div>
+          <p class="office-addr">L202, Jai Mangal Oil Compound, Plots 48-49, 2nd Floor, Sector 19A, Vashi, Navi Mumbai 400703</p>
+          <a href="tel:+919833030691" class="office-link">+91 98330 30691</a><br />
+          <a href="tel:+919082946114" class="office-link">+91 90829 46114</a><br />
+          <a href="mailto:mukeshtoolscnc@gmail.com" class="office-link">mukeshtoolscnc@gmail.com</a>
+        </div>
+
+        <div>
+          <div class="office-label">Outlet — Vasai East</div>
+          <p class="office-addr">Gala 5, Opp. Sagar Signature, Near BVA Office, Waliv Phata, Waliv, Vasai East, Palghar 401208</p>
+          <a href="tel:+919321515672" class="office-link">+91 9321 515672</a><br />
+          <a href="mailto:mtoolcorp@gmail.com" class="office-link">mtoolcorp@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© Mukesh Tools Corporation · Wholesale Trader Since 1998 · Mon–Sat 9am–7pm, Sun 10am–5pm</span>
+        <button type="button" class="cms-trigger" id="openCmsBtn">CMS Studio &amp; Hero Video</button>
+      </div>
+
+      <div class="footer-wordmark-reveal" aria-hidden="true">
+        <div class="footer-giant-mark">
+          <svg class="footer-giant-emblem" viewBox="-2 -2 148 155" fill="none">
+            <g fill="url(#mtGold)">
+              <path d="M0 60 57 3 68 14 16 66 68 118 57 129Z"/>
+              <path d="M32 60 92 0 139 47H117L92 22 43 71Z"/>
+              <path d="M86 40 94 32 109 47H93Z"/>
+              <path d="M5 90 16 79 63 126 87 102H109L63 148Z"/>
+              <path d="M84 141 123 102H144L95 151Z"/>
+            </g>
+          </svg>
+          <span class="footer-giant-text">Mukesh Tools</span>
+        </div>
+        <span class="footer-since-tag">NAVI MUMBAI · VASAI EAST · EST. 1998</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Drawers -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <aside class="drawer" id="quoteDrawer" role="dialog" aria-modal="true" aria-label="B2B Quote Basket">
+    <div class="drawer-head">
+      <h3 style="font-size: 17px; font-weight: 700;">B2B Quote Basket</h3>
+      <button type="button" class="drawer-close" id="closeQuoteBtn" aria-label="Close">×</button>
+    </div>
+    <div class="drawer-body" id="quoteBody"></div>
+    <div class="drawer-foot">
+      <div style="display:flex; justify-content:space-between; font-size:14px; margin-bottom:4px;">
+        <span style="color:var(--ink-muted);">Ref. Estimate</span>
+        <strong id="quoteTotal" style="font-family:var(--font-mono);">₹0</strong>
+      </div>
+      <input class="form-input" id="qCompany" type="text" placeholder="Company / Shop Name" />
+      <input class="form-input" id="qNotes" type="text" placeholder="Workpiece material or delivery note" />
+      <div style="display:flex; gap:8px;">
+        <button type="button" class="btn-ghost" id="copyQuoteBtn" style="flex:1; height:42px; justify-content:center;">Copy Draft</button>
+        <button type="button" class="btn-primary" id="waQuoteBtn" style="flex:1.2; height:42px; justify-content:center;">Prepare WhatsApp</button>
+      </div>
+    </div>
+  </aside>
+
+  <aside class="drawer" id="cmsDrawer" role="dialog" aria-modal="true" aria-label="CMS Studio">
+    <div class="drawer-head">
+      <h3 style="font-size: 17px; font-weight: 700;">CMS Studio</h3>
+      <button type="button" class="drawer-close" id="closeCmsBtn" aria-label="Close">×</button>
+    </div>
+    <div class="drawer-body">
+      <!-- Live Scrolltide Video-to-Canvas Scrubber Loader -->
+      <div class="video-drop-box">
+        <div class="app-group-label" style="margin-bottom:6px;">Scrolltide Hero Video Scrubber</div>
+        <p style="font-size:12.5px; color:var(--ink-muted); line-height:1.45; margin-bottom:10px;">
+          Load your downloaded CNC turning <code>.mp4</code> clip to extract frames in-browser and scrub it 1-to-1 with scroll on the hero canvas.
+        </p>
+        <input type="file" id="heroVideoInput" accept="video/mp4,video/webm" style="display:none;" />
+        <button type="button" class="btn-primary" id="loadVideoBtn" style="height:36px; padding:0 16px; font-size:12.5px;">Load MP4 into Hero</button>
+        <span id="videoStatus" style="display:block; margin-top:8px; font-family:var(--font-mono); font-size:11px; color:var(--ink-subtle);">Active: Built-in Studio Sequence</span>
+      </div>
+
+      <div class="form-field">
+        <label class="form-label" for="cmsHeroTitle">Hero Headline</label>
+        <input class="form-input" id="cmsHeroTitle" type="text" />
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="cmsHeroSub">Hero Subcopy</label>
+        <input class="form-input" id="cmsHeroSub" type="text" />
+      </div>
+      <button type="button" class="btn-primary" id="saveHeroBtn" style="height:38px; padding:0 18px; font-size:13px; margin-bottom:20px;">Update Hero</button>
+
+      <div style="border-top:1px solid var(--hairline); padding-top:16px; margin-bottom:18px;">
+        <div class="app-group-label">Add New SKU</div>
+        <form id="cmsAddForm">
+          <div class="form-field"><input class="form-input" id="cmsCode" placeholder="ISO Code (e.g. CNMG 120408)" required /></div>
+          <div class="form-field"><select class="form-input" id="cmsCat"></select></div>
+          <div class="form-field"><input class="form-input" id="cmsSpec" placeholder="Spec / Application" required /></div>
+          <div class="form-field"><input class="form-input" id="cmsPrice" type="number" min="1" placeholder="Ref Rate (₹)" required /></div>
+          <button type="submit" class="btn-primary" style="height:38px; padding:0 18px; font-size:13px;">Add SKU</button>
+        </form>
+      </div>
+
+      <div style="border-top:1px solid var(--hairline); padding-top:14px;">
+        <div class="app-group-label">Stocked SKUs (<span id="cmsCount">0</span>)</div>
+        <div id="cmsList"></div>
+      </div>
+    </div>
+    <div class="drawer-foot">
+      <div style="display:flex; gap:8px;">
+        <button type="button" class="btn-ghost" id="resetCmsBtn" style="flex:1; height:40px; justify-content:center; font-size:13px;">Reset</button>
+        <button type="button" class="btn-primary" id="exportCmsBtn" style="flex:1.3; height:40px; justify-content:center; font-size:13px;">Export JSON</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

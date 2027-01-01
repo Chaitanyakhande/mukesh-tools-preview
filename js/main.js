@@ -6,6 +6,7 @@ import { initTheme } from './theme.js';
 import { initHero, renderHeroCanvas } from './hero.js';
 import { initPassage, syncPassageUI } from './passage.js';
 import { initCatalog, exploreDivisionInFinder } from './catalog.js';
+import { initNavMenu } from './nav-menu.js';
 
 loadState();
 initTheme();
@@ -13,6 +14,7 @@ initDrawers();
 initHero();
 initPassage(exploreDivisionInFinder);
 initCatalog();
+initNavMenu();
 
 const navBar = document.getElementById('navBar');
 
